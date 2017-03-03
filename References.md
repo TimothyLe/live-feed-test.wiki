@@ -8,3 +8,4 @@
 [addEventListener is not a function](http://stackoverflow.com/questions/32027935/addeventlistener-is-not-a-function-why-is-this-error-occur)  
 [obj Errortype addEventListener is not a function](http://stackoverflow.com/questions/15485030/why-am-i-getting-typeerror-obj-addeventlistener-is-not-a-function)  
 [cannot read property of addeventlistener is null](http://stackoverflow.com/questions/26107125/cannot-read-property-addeventlistener-of-null)  
+[AJAX is not defined](http://stackoverflow.com/questions/18963022/jquery-ajax-referenceerror-ajax-is-not-defined)
